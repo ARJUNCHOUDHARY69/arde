@@ -41,20 +41,7 @@ keycloak-arde-spi/
 
 ---
 
-## 🗄️ Database Prerequisites (Already Completed)
-
-The database preparation script `keycloak_db_prep.sql` has already been executed on MySQL:
-- Added `DCODE` column to `ardesecurity.users` and populated seniority levels:
-  - `1001` (Anita Sharma) = 900 (Executive - all 5 designation roles)
-  - `1002` (Rahul Mehta) = 700 (Senior Lead - 4 designation roles)
-  - `1003` (Priya Nair) = 600 (Mid-Senior - 3 designation roles)
-  - `1004` (Vikram Rao) = 500 (Mid Level - 2 designation roles)
-  - `1005` (Neha Kapoor) = 400 (Entry Professional - 1 designation role)
-  - `1006` (Arjun Patel) = NULL
-  - `1007` (Sanjay Verma) = NULL (Inactive, `IS_ACTIVE=0`)
-  - `1008` (Meera Iyer) = 700 (Senior Lead - 4 designation roles)
-- Created dedicated read-only database user `keycloak_ro` with password `Kc@ArDe2026!`.
-
+ 
 ---
 
 ## 🚀 Build Instructions
