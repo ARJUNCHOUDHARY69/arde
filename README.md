@@ -1,5 +1,4 @@
-# ArDeSecurity Keycloak User Storage & RBAC SPI (Phase 1)
-
+# ArDeSecurity Keycloak User Storage & RBAC SPI 
 This project provides a custom **Keycloak User Storage Provider** and **OpenID Connect Protocol Mapper** that directly federates identity and 3-tier Role-Based Access Control (RBAC) from the `ardesecurity` MySQL database into Keycloak.
 
 ---
