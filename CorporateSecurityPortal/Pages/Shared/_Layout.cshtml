@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CorporateSecurityPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark mb-4">
+            <div class="container">
+                <a class="navbar-brand" asp-area="" asp-page="/Index">ArDeSecurity</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/Index">Home</a>
+                        </li>
+                        
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-page="/Dashboard">Dashboard</a>
+                            </li>
+
+                            @if (User.IsInRole("Security Administrator"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-danger" asp-area="" asp-page="/Admin"><i class="bi bi-shield-lock-fill me-1"></i>Admin</a>
+                                </li>
+                            }
+                            
+                            @if (User.IsInRole("Security Auditor"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-warning" asp-area="" asp-page="/Audit"><i class="bi bi-journal-text me-1"></i>Audit</a>
+                                </li>
+                            }
+
+                            @if (User.IsInRole("Security Analyst"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-info" asp-area="" asp-page="/Analyst"><i class="bi bi-shield-shaded me-1"></i>Analyst</a>
+                                </li>
+                            }
+
+                            @if (User.IsInRole("Application User"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-success" asp-area="" asp-page="/AppUser"><i class="bi bi-person-workspace me-1"></i>User Portal</a>
+                                </li>
+                            }
+
+                            @if (User.IsInRole("Asset Manager"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-secondary" asp-area="" asp-page="/Assets"><i class="bi bi-laptop me-1"></i>Assets</a>
+                                </li>
+                            }
+
+                            @if (User.IsInRole("Network Administrator"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-primary" asp-area="" asp-page="/Network"><i class="bi bi-diagram-3 me-1"></i>Network</a>
+                                </li>
+                            }
+                        }
+                    </ul>
+                    
+                    <ul class="navbar-nav">
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="bi bi-person-circle"></i> @User.Identity.Name
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">Profile</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li>
+                                        <!-- Need a form for POSTing to a signout endpoint, but for demo we can just have a button or link if we create an endpoint. We will create a simple logout endpoint in program.cs or just a link -->
+                                        <a class="dropdown-item" href="/Logout">Logout</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-page="/Dashboard">Login</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted mt-5 py-3">
+        <div class="container text-center">
+            &copy; 2026 - ArDeSecurity Corporate Portal
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

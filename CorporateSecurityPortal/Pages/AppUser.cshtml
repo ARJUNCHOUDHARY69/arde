@@ -1,0 +1,48 @@
+@page
+@model AppUserModel
+@{
+    ViewData["Title"] = "Application User Portal";
+}
+
+<div class="alert alert-success">
+    <h2><i class="bi bi-person-workspace"></i> Application User Portal</h2>
+    <p>This workspace is accessible to users with the <strong>Application User</strong> role.</p>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6 mb-3">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-header bg-success text-white fw-bold">
+                <i class="bi bi-person-check-fill me-1"></i> User Workspace & Self-Service
+            </div>
+            <div class="card-body">
+                <p>Welcome, <strong>@User.Identity?.Name</strong>. You have standard application access to Corporate Security Portal.</p>
+                <div class="list-group">
+                    <div class="list-group-item">
+                        <h6 class="mb-1"><i class="bi bi-key-fill text-primary me-2"></i>My Access Permissions</h6>
+                        <p class="mb-1 text-muted small">View your active application authorizations and session tokens on the Dashboard.</p>
+                    </div>
+                    <div class="list-group-item">
+                        <h6 class="mb-1"><i class="bi bi-bell-fill text-warning me-2"></i>Security Notices</h6>
+                        <p class="mb-1 text-muted small">All systems operational. Mandatory password encryption (SHA-1) is active.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-header bg-dark text-white fw-bold">
+                <i class="bi bi-info-circle-fill me-1"></i> System Information
+            </div>
+            <div class="card-body">
+                <p>Application: <strong>Corporate Security Portal</strong></p>
+                <p>Security Context: <strong>3-Tier RBAC (Single Sign-On)</strong></p>
+                <div class="alert alert-light border mt-3">
+                    <small class="text-muted"><i class="bi bi-shield-lock me-1"></i> For elevated privileges (Administrator, Auditor, or Analyst), contact the Security Administrator team.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

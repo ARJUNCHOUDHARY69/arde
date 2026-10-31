@@ -1,0 +1,19 @@
+@page
+@model AdminModel
+@{
+    ViewData["Title"] = "Security Administration";
+}
+
+<div class="alert alert-danger">
+    <h2><i class="bi bi-shield-lock-fill"></i> Security Administration</h2>
+    <p>This is a highly restricted area. Only users with the <strong>Security Administrator</strong> role can access this page.</p>
+</div>
+
+<div class="card mt-4">
+    <div class="card-header">
+        System Configuration
+    </div>
+    <div class="card-body">
+        <p>Welcome, @User.Identity?.Name. You have full administrative access to the system.</p>
+    </div>
+</div>
