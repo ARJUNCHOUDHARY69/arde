@@ -15,42 +15,42 @@ flowchart TD
         Browser["User Browser"]
     end
 
-    subgraph PortalApp["Corporate Security Portal (ASP.NET Core .NET 10)"]
-        OIDC["OpenID Connect Middleware (PKCE)"]
+    subgraph PortalApp["Corporate Security Portal - ASP.NET Core .NET 10"]
+        OIDC["OpenID Connect Middleware - PKCE"]
         ClaimsTrans["KeycloakClaimsTransformer"]
         Policies["6 RBAC Authorization Policies"]
-        Pages["Razor Pages: /Admin, /Audit, /Analyst, /AppUser, /Assets, /Network"]
+        Pages["Razor Pages: Admin, Audit, Analyst, AppUser, Assets, Network"]
     end
 
-    subgraph KeycloakServer["Keycloak 26.7.2 (Federated Identity Provider)"]
+    subgraph KeycloakServer["Keycloak 26.7.2 - Federated Identity Provider"]
         Realm["Realm: ARDE"]
         ClientDef["Client: corporate-security-portal"]
-        Mappers["Protocol Mappers (3-Tier Roles)"]
+        Mappers["Protocol Mappers - 3-Tier Roles"]
         
-        subgraph CustomSPI["Custom Keycloak SPI (keycloak-arde-spi-1.0.0.jar)"]
+        subgraph CustomSPI["Custom Keycloak SPI - keycloak-arde-spi-1.0.0.jar"]
             Provider["ArdeUserStorageProvider"]
-            Encoder["ArdePasswordEncoder (SHA-1)"]
-            Adapter["ArdeDbAdapter (JDBC Pool)"]
-            EnvSPI["ArdeEnvLoader (.env support)"]
+            Encoder["ArdePasswordEncoder - SHA-1"]
+            Adapter["ArdeDbAdapter - JDBC Pool"]
+            EnvSPI["ArdeEnvLoader - env support"]
         end
     end
 
-    subgraph Database["Legacy MySQL Database (ardesecurity)"]
-        UsersTbl["users & user_credentials"]
-        RolesTbl["app_roles & userinroles"]
-        GroupsTbl["department_groups & grouproles"]
-        OrgRolesTbl["org_roles & useringrouproles"]
+    subgraph Database["Legacy MySQL Database - ardesecurity"]
+        UsersTbl["users and user_credentials"]
+        RolesTbl["app_roles and userinroles"]
+        GroupsTbl["department_groups and grouproles"]
+        OrgRolesTbl["org_roles and useringrouproles"]
     end
 
-    Browser -->|1. HTTPS Request| PortalApp
-    PortalApp -->|2. OIDC Challenge (PKCE)| KeycloakServer
-    KeycloakServer -->|3. Delegate Credential & User Lookup| CustomSPI
-    CustomSPI -->|4. SQL Prepared Queries (Zero Schema Change)| Database
-    CustomSPI -->|5. Dual-Mode Verify & Transparent Migration| UsersTbl
-    KeycloakServer -->|6. JWT Access & ID Tokens with 3-Tier Claims| PortalApp
-    PortalApp -->|7. Transform Claims -> .NET Roles| ClaimsTrans
-    ClaimsTrans -->|8. Evaluate Policy| Policies
-    Policies -->|9. Render Protected Page| Browser
+    Browser -->|"1. HTTPS Request"| PortalApp
+    PortalApp -->|"2. OIDC Challenge with PKCE"| KeycloakServer
+    KeycloakServer -->|"3. Delegate Credential and User Lookup"| CustomSPI
+    CustomSPI -->|"4. SQL Prepared Queries - Zero Schema Change"| Database
+    CustomSPI -->|"5. Dual-Mode Verify and Transparent Migration"| UsersTbl
+    KeycloakServer -->|"6. JWT Access and ID Tokens with 3-Tier Claims"| PortalApp
+    PortalApp -->|"7. Transform Claims to .NET Roles"| ClaimsTrans
+    ClaimsTrans -->|"8. Evaluate Policy"| Policies
+    Policies -->|"9. Render Protected Page"| Browser
 ```
 
 ---
@@ -94,30 +94,30 @@ sequenceDiagram
     participant KC as Keycloak 26 Server
     participant SPI as ArdeUserStorageProvider
     participant Enc as ArdePasswordEncoder
-    participant DB as MySQL (ardesecurity.users)
+    participant DB as MySQL Database
 
-    Employee->>KC: Submits Login (username, password)
-    KC->>SPI: isValid(realm, user, credentialInput)
+    Employee->>KC: Submits Login credentials
+    KC->>SPI: isValid user credentialInput
     SPI->>DB: Query user credentials by EMP_NO
     DB-->>SPI: Returns stored password string
     
     alt Stored Password is 40-char SHA-1 Hash
-        SPI->>Enc: constantTimeEquals(encodeSha1Hex(inputPassword), storedPassword)
-        Enc-->>SPI: True / False
+        SPI->>Enc: constantTimeEquals encodeSha1Hex
+        Enc-->>SPI: Validation Result
     else Stored Password is Legacy Plaintext
-        SPI->>Enc: constantTimeEquals(inputPassword, storedPassword)
+        SPI->>Enc: constantTimeEquals plaintext
         alt Plaintext Matches
             Enc-->>SPI: Match Success
-            SPI->>Enc: encodeSha1Hex(inputPassword)
+            SPI->>Enc: encodeSha1Hex inputPassword
             Enc-->>SPI: 40-character SHA-1 hex string
-            SPI->>DB: UPDATE users SET PASSWORD = ? WHERE EMP_NO = ?
-            Note over SPI,DB: Password transparently upgraded to SHA-1!
+            SPI->>DB: UPDATE users SET PASSWORD with SHA-1 hash
+            Note over SPI,DB: Password transparently upgraded to SHA-1
         else Plaintext Mismatch
             Enc-->>SPI: Authentication Failed
         end
     end
-    SPI-->>KC: Credential Validation Result (True / False)
-    KC-->>Employee: Auth Success (OIDC Code) / Invalid Credentials
+    SPI-->>KC: Return Credential Validation Result
+    KC-->>Employee: Auth Success with OIDC Code or Invalid Credentials
 ```
 
 ---
@@ -238,20 +238,20 @@ erDiagram
         int EMP_NO PK
         string USER_NAME
         string EMAIL
-        string PASSWORD "SHA-1 Hash (40 hex chars)"
+        string PASSWORD "SHA-1 Hash"
         int ACTIVE_FLAG
     }
     app_roles {
         int ROLE_ID PK
-        string ROLE_NAME "e.g. Security Administrator, Application User"
+        string ROLE_NAME "Application Roles"
     }
     department_groups {
         int GROUP_ID PK
-        string GROUP_NAME "e.g. IT, Audit, Security, Operations"
+        string GROUP_NAME "Department Groups"
     }
     org_roles {
         int ORG_ROLE_ID PK
-        string ORG_ROLE_NAME
+        string ORG_ROLE_NAME "Organizational Roles"
     }
 ```
 
