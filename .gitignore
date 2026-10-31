@@ -10,7 +10,6 @@
 ## Environment and sensitive files
 .env
 .env.*
-!.env.example
 *.local.json
 
 ## OS generated files
