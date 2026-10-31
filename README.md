@@ -85,39 +85,25 @@ The custom SPI (`keycloak-arde-spi-1.0.0.jar`) is a high-performance Java extens
 | `ArdeEnvLoader.java` | `org.arde.keycloak` | Config loader: loads `.env` variables with graceful fallback to system env |
 | `ArdeUser.java` | `org.arde.keycloak.model` | UserModel wrapper representing MySQL user in Keycloak memory |
 
-### Transparent Password Migration Sequence
+### Transparent Password Migration Flow
 
 ```mermaid
 sequenceDiagram
-    autonumber
-    actor Employee as Employee / User
-    participant KC as Keycloak 26 Server
-    participant SPI as ArdeUserStorageProvider
-    participant Enc as ArdePasswordEncoder
+    actor User as Employee
+    participant Keycloak as Keycloak Server
     participant DB as MySQL Database
 
-    Employee->>KC: Submits Login credentials
-    KC->>SPI: isValid user credentialInput
-    SPI->>DB: Query user credentials by EMP_NO
-    DB-->>SPI: Returns stored password string
-    
-    alt Stored Password is 40-char SHA-1 Hash
-        SPI->>Enc: constantTimeEquals encodeSha1Hex
-        Enc-->>SPI: Validation Result
-    else Stored Password is Legacy Plaintext
-        SPI->>Enc: constantTimeEquals plaintext
-        alt Plaintext Matches
-            Enc-->>SPI: Match Success
-            SPI->>Enc: encodeSha1Hex inputPassword
-            Enc-->>SPI: 40-character SHA-1 hex string
-            SPI->>DB: UPDATE users SET PASSWORD with SHA-1 hash
-            Note over SPI,DB: Password transparently upgraded to SHA-1
-        else Plaintext Mismatch
-            Enc-->>SPI: Authentication Failed
-        end
+    User->>Keycloak: 1. Login with password (e.g. Test@123)
+    Keycloak->>DB: 2. Check stored password
+
+    alt Case 1: Already SHA-1 Hash
+        DB-->>Keycloak: Stored SHA-1 hash matches
+        Keycloak-->>User: 3. Login Approved!
+    else Case 2: Legacy Plaintext
+        DB-->>Keycloak: Plaintext matches
+        Keycloak->>DB: Transparently auto-save SHA-1 hash
+        Keycloak-->>User: 3. Login Approved (Password Migrated!)
     end
-    SPI-->>KC: Return Credential Validation Result
-    KC-->>Employee: Auth Success with OIDC Code or Invalid Credentials
 ```
 
 ---
