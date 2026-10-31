@@ -299,12 +299,3 @@ Set-Location "C:\Users\arjun\Downloads\keycloak-26.7.2\keycloak-26.7.2"
 3. Access the portal in your web browser:
    - **URL**: `https://localhost:7001` (or `http://localhost:5000`)
    - Click **Login** -> Authenticate via Keycloak login page using any test account (e.g. `rajesh.kumar` / `Test@123`).
-
----
-
-## 7. Git Repository Management
-
-### Public Repository
-- **URL**: [https://github.com/ARJUNCHOUDHARY69/arde](https://github.com/ARJUNCHOUDHARY69/arde)
-- **Contents**: Clean, production-ready ASP.NET Core application (`CorporateSecurityPortal`), solution file, and `.gitignore`.
-- **Security Compliance**: All sensitive configuration files (`.env`), credentials, database dumps, and compiled binaries (`bin/`, `obj/`) are strictly excluded from remote tracking.
