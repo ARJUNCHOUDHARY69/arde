@@ -10,47 +10,18 @@ The **ArDeSecurity** platform provides enterprise-grade **Federated Identity & A
 ### Architectural Blueprint
 
 ```mermaid
-flowchart TD
-    subgraph Client["Client Browser / End User"]
-        Browser["User Browser"]
-    end
+flowchart LR
+    Browser["User Browser"]
+    Portal["Corporate Security Portal<br/>(.NET 10 ASP.NET Core)"]
+    Keycloak["Keycloak 26 Server<br/>(ARDE Realm)"]
+    SPI["Custom SPI<br/>(User Storage & SHA-1)"]
+    DB[("MySQL Database<br/>ardesecurity")]
 
-    subgraph PortalApp["Corporate Security Portal - ASP.NET Core .NET 10"]
-        OIDC["OpenID Connect Middleware - PKCE"]
-        ClaimsTrans["KeycloakClaimsTransformer"]
-        Policies["6 RBAC Authorization Policies"]
-        Pages["Razor Pages: Admin, Audit, Analyst, AppUser, Assets, Network"]
-    end
-
-    subgraph KeycloakServer["Keycloak 26.7.2 - Federated Identity Provider"]
-        Realm["Realm: ARDE"]
-        ClientDef["Client: corporate-security-portal"]
-        Mappers["Protocol Mappers - 3-Tier Roles"]
-        
-        subgraph CustomSPI["Custom Keycloak SPI - keycloak-arde-spi-1.0.0.jar"]
-            Provider["ArdeUserStorageProvider"]
-            Encoder["ArdePasswordEncoder - SHA-1"]
-            Adapter["ArdeDbAdapter - JDBC Pool"]
-            EnvSPI["ArdeEnvLoader - env support"]
-        end
-    end
-
-    subgraph Database["Legacy MySQL Database - ardesecurity"]
-        UsersTbl["users and user_credentials"]
-        RolesTbl["app_roles and userinroles"]
-        GroupsTbl["department_groups and grouproles"]
-        OrgRolesTbl["org_roles and useringrouproles"]
-    end
-
-    Browser -->|"1. HTTPS Request"| PortalApp
-    PortalApp -->|"2. OIDC Challenge with PKCE"| KeycloakServer
-    KeycloakServer -->|"3. Delegate Credential and User Lookup"| CustomSPI
-    CustomSPI -->|"4. SQL Prepared Queries - Zero Schema Change"| Database
-    CustomSPI -->|"5. Dual-Mode Verify and Transparent Migration"| UsersTbl
-    KeycloakServer -->|"6. JWT Access and ID Tokens with 3-Tier Claims"| PortalApp
-    PortalApp -->|"7. Transform Claims to .NET Roles"| ClaimsTrans
-    ClaimsTrans -->|"8. Evaluate Policy"| Policies
-    Policies -->|"9. Render Protected Page"| Browser
+    Browser -->|1. HTTPS| Portal
+    Portal -->|2. OIDC / PKCE| Keycloak
+    Keycloak -->|3. Federation| SPI
+    SPI -->|4. SQL Query| DB
+    Keycloak -.->|5. JWT Roles| Portal
 ```
 
 ---
