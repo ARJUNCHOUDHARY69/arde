@@ -331,33 +331,7 @@ Set-Location "C:\Users\arjun\Downloads\keycloak-26.7.2\keycloak-26.7.2"
 
 ---
 
-## 7. Automated Testing & Verification Framework
-
-The solution includes automated verification scripts testing all 7 layers of the system.
-
-### Running the Master Verification Suite
-
-Execute the master regression test harness from PowerShell:
-```powershell
-powershell.exe -ExecutionPolicy Bypass -File .\run_master_verification.ps1
-```
-
-### Test Suite Coverage (101 / 101 Passed)
-
-| Suite | Component Under Test | Scope of Assertions | Result |
-| :---: | :--- | :--- | :---: |
-| **Suite 1** | **SHA-1 Passwords & Auto-Migration** | Validates SHA-1 format, password verification, and on-the-fly plaintext-to-SHA-1 migration | **PASSED** |
-| **Suite 2** | **Department Groups (17 Tests)** | Tests group memberships, user assignments, and database write safeguards | **PASSED** |
-| **Suite 3** | **Client Roles (22 Tests)** | Tests application registration, client-scoped role assignments, and OIDC client scopes | **PASSED** |
-| **Suite 4** | **Realm Roles (37 Tests)** | Tests realm-wide roles, composite hierarchies, and role inheritance | **PASSED** |
-| **Suite 5** | **Claims Transformer (11 Tests)** | Unit tests for `KeycloakClaimsTransformer` (JSON arrays, malformed tokens, idempotency) | **PASSED** |
-| **Suite 6** | **Portal Compilation** | Builds ASP.NET Core project with .NET 10 SDK verifying zero syntax/binding errors | **PASSED** |
-| **Suite 7** | **Master Employee RBAC** | Live OIDC token verification for all seed users (1001 to 1008) against role policies | **PASSED** |
-| **TOTAL** | **Comprehensive System Validation** | **101 Individual Assertions Validated** | **100% SUCCESS** |
-
----
-
-## 8. Git Repository Management
+## 7. Git Repository Management
 
 ### Public Repository
 - **URL**: [https://github.com/ARJUNCHOUDHARY69/arde](https://github.com/ARJUNCHOUDHARY69/arde)
