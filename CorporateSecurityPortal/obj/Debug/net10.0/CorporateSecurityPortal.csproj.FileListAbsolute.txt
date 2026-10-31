@@ -1,216 +1,324 @@
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\appsettings.Development.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\appsettings.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.staticwebassets.runtime.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.staticwebassets.endpoints.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.exe
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.deps.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.runtimeconfig.json
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.pdb
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
-D:\test\CorporateSecurityPortal\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.csproj.AssemblyReference.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\rpswa.dswa.cache.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.GeneratedMSBuildEditorConfig.editorconfig
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.AssemblyInfoInputs.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.AssemblyInfo.cs
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.csproj.CoreCompileInputs.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.MvcApplicationPartsAssemblyInfo.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.RazorAssemblyInfo.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.RazorAssemblyInfo.cs
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\rjimswa.dswa.cache.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\bundle\CorporateSecurityPortal.styles.css
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\projectbundle\CorporateSecurityPortal.bundle.scp.css
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tmeaes6xxq-{0}-b9sayid5wm-b9sayid5wm.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\oyez5gu6a3-{0}-61n19gt1b8-61n19gt1b8.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\jcy0su6151-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\fz5wg9cdf8-{0}-bqjiyaj88i-bqjiyaj88i.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\kxvetciak2-{0}-c2jlpeoesf-c2jlpeoesf.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\u934xbx11n-{0}-erw9l3u2r3-erw9l3u2r3.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\mmyy5y6hor-{0}-aexeepp0ev-aexeepp0ev.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\yaguq3eyz3-{0}-d7shbmvgxk-d7shbmvgxk.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\dkl73hhgce-{0}-ausgxo2sd3-ausgxo2sd3.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\8b327dlc2j-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\it53aeelz6-{0}-cosvhxvwiu-cosvhxvwiu.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\zekz8xd8n2-{0}-ub07r2b239-ub07r2b239.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\01bqj1exfy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\9mfrjsf9wx-{0}-b7pk76d08c-b7pk76d08c.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\rkwhcnap3i-{0}-fsbi9cje9m-fsbi9cje9m.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\cojqtcf50p-{0}-rzd6atqjts-rzd6atqjts.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\dx8ne0gade-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\au5rlbzmc1-{0}-dxx9fxp4il-dxx9fxp4il.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\7op6qiq8u5-{0}-jd9uben2k1-jd9uben2k1.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\xig7mrkuyc-{0}-khv3u5hwcm-khv3u5hwcm.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\yozx2h5kqx-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\jf19wd891o-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qqcl3ge1eo-{0}-c2oey78nd0-c2oey78nd0.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ync1ljk4ch-{0}-tdbxkamptv-tdbxkamptv.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\78baew1uq6-{0}-j5mq2jizvt-j5mq2jizvt.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\h728z0dk8u-{0}-06098lyss8-06098lyss8.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\otjf04kkv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\41h09wvpgo-{0}-s35ty4nyc5-s35ty4nyc5.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\t9dvjka8ka-{0}-pj5nd1wqec-pj5nd1wqec.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\wu43jl9zpl-{0}-46ein0sx1k-46ein0sx1k.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\hckb9pal25-{0}-v0zj4ognzu-v0zj4ognzu.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\f428pb5j1g-{0}-37tfw0ft22-37tfw0ft22.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\fg3yuwuax2-{0}-hrwsygsryq-hrwsygsryq.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ks5gvg27td-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\o40hecsvaa-{0}-ft3s53vfgj-ft3s53vfgj.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\x14vnvf98l-{0}-6cfz1n2cew-6cfz1n2cew.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\r5bkca7n3z-{0}-6pdc2jztkx-6pdc2jztkx.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\nit5rlu0c2-{0}-493y06b0oq-493y06b0oq.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\8wsfpyzxwc-{0}-iovd86k7lj-iovd86k7lj.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qfr97kxrto-{0}-vr1egmr9el-vr1egmr9el.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\rue0lvw61w-{0}-kbrnm935zg-kbrnm935zg.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\xzdh4nbhcg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\h9itjzmvm5-{0}-y7v9cxd14o-y7v9cxd14o.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tj9c9cvqmv-{0}-notf2xhcfb-notf2xhcfb.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\k4wl9oulh4-{0}-h1s4sie4z3-h1s4sie4z3.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\wav2zblfk4-{0}-63fj8s7r0e-63fj8s7r0e.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ml6visdhqo-{0}-0j3bgjxly4-0j3bgjxly4.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\iukf1sk8im-{0}-47otxtyo56-47otxtyo56.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\9g2d81eube-{0}-4v8eqarkd7-4v8eqarkd7.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\u4kf44l45y-{0}-356vix0kms-356vix0kms.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\a26lu7emsj-{0}-83jwlth58m-83jwlth58m.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\1xn9u29cwp-{0}-mrlpezrjn3-mrlpezrjn3.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\0yjp73j21m-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\78qpac0o1b-{0}-ag7o75518u-ag7o75518u.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tzlpfr9ksx-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\1ewlh8h7zp-{0}-0i3buxo5is-0i3buxo5is.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\7t4nahm6o7-{0}-o1o13a6vjx-o1o13a6vjx.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qoe7kg7dwu-{0}-ttgo8qnofa-ttgo8qnofa.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\y7bfhqagnb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ihzzs2zsy4-{0}-muycvpuwrr-muycvpuwrr.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ob0ed7tkop-{0}-87fc7y1x7t-87fc7y1x7t.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\effl0545e4-{0}-mlv21k5csn-mlv21k5csn.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\egy8xmhvhh-{0}-nssf4p2s3f-nssf4p2s3f.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\compressed\5ju7jcj6by-{0}-nssf4p2s3f-nssf4p2s3f.gz
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.json.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.development.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.endpoints.json
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\swae.build.ex.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\Corporat.7D15A298.Up2Date
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.dll
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\refint\CorporateSecurityPortal.dll
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.pdb
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.genruntimeconfig.cache
-D:\test\CorporateSecurityPortal\obj\Debug\net10.0\ref\CorporateSecurityPortal.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\appsettings.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.staticwebassets.endpoints.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.staticwebassets.runtime.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.exe
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.deps.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.runtimeconfig.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\CorporateSecurityPortal.pdb
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.csproj.AssemblyReference.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\rpswa.dswa.cache.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.AssemblyInfoInputs.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.AssemblyInfo.cs
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.csproj.CoreCompileInputs.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.RazorAssemblyInfo.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.RazorAssemblyInfo.cs
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\rjimswa.dswa.cache.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\bundle\CorporateSecurityPortal.styles.css
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\scopedcss\projectbundle\CorporateSecurityPortal.bundle.scp.css
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\oyez5gu6a3-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\jcy0su6151-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\fz5wg9cdf8-{0}-bqjiyaj88i-bqjiyaj88i.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\kxvetciak2-{0}-c2jlpeoesf-c2jlpeoesf.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\u934xbx11n-{0}-erw9l3u2r3-erw9l3u2r3.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\mmyy5y6hor-{0}-aexeepp0ev-aexeepp0ev.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\yaguq3eyz3-{0}-d7shbmvgxk-d7shbmvgxk.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\dkl73hhgce-{0}-ausgxo2sd3-ausgxo2sd3.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\8b327dlc2j-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\it53aeelz6-{0}-cosvhxvwiu-cosvhxvwiu.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\zekz8xd8n2-{0}-ub07r2b239-ub07r2b239.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\01bqj1exfy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\9mfrjsf9wx-{0}-b7pk76d08c-b7pk76d08c.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\rkwhcnap3i-{0}-fsbi9cje9m-fsbi9cje9m.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\cojqtcf50p-{0}-rzd6atqjts-rzd6atqjts.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\dx8ne0gade-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\au5rlbzmc1-{0}-dxx9fxp4il-dxx9fxp4il.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\7op6qiq8u5-{0}-jd9uben2k1-jd9uben2k1.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\xig7mrkuyc-{0}-khv3u5hwcm-khv3u5hwcm.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\yozx2h5kqx-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\jf19wd891o-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qqcl3ge1eo-{0}-c2oey78nd0-c2oey78nd0.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ync1ljk4ch-{0}-tdbxkamptv-tdbxkamptv.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\78baew1uq6-{0}-j5mq2jizvt-j5mq2jizvt.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\h728z0dk8u-{0}-06098lyss8-06098lyss8.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\otjf04kkv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\41h09wvpgo-{0}-s35ty4nyc5-s35ty4nyc5.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\t9dvjka8ka-{0}-pj5nd1wqec-pj5nd1wqec.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\wu43jl9zpl-{0}-46ein0sx1k-46ein0sx1k.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\hckb9pal25-{0}-v0zj4ognzu-v0zj4ognzu.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\f428pb5j1g-{0}-37tfw0ft22-37tfw0ft22.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\fg3yuwuax2-{0}-hrwsygsryq-hrwsygsryq.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ks5gvg27td-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\o40hecsvaa-{0}-ft3s53vfgj-ft3s53vfgj.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\x14vnvf98l-{0}-6cfz1n2cew-6cfz1n2cew.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\r5bkca7n3z-{0}-6pdc2jztkx-6pdc2jztkx.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\nit5rlu0c2-{0}-493y06b0oq-493y06b0oq.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\8wsfpyzxwc-{0}-iovd86k7lj-iovd86k7lj.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qfr97kxrto-{0}-vr1egmr9el-vr1egmr9el.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\rue0lvw61w-{0}-kbrnm935zg-kbrnm935zg.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\xzdh4nbhcg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\h9itjzmvm5-{0}-y7v9cxd14o-y7v9cxd14o.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tj9c9cvqmv-{0}-notf2xhcfb-notf2xhcfb.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\k4wl9oulh4-{0}-h1s4sie4z3-h1s4sie4z3.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\wav2zblfk4-{0}-63fj8s7r0e-63fj8s7r0e.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ml6visdhqo-{0}-0j3bgjxly4-0j3bgjxly4.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\iukf1sk8im-{0}-47otxtyo56-47otxtyo56.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\9g2d81eube-{0}-4v8eqarkd7-4v8eqarkd7.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\u4kf44l45y-{0}-356vix0kms-356vix0kms.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\a26lu7emsj-{0}-83jwlth58m-83jwlth58m.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\1xn9u29cwp-{0}-mrlpezrjn3-mrlpezrjn3.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\0yjp73j21m-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\78qpac0o1b-{0}-ag7o75518u-ag7o75518u.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tzlpfr9ksx-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\1ewlh8h7zp-{0}-0i3buxo5is-0i3buxo5is.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\7t4nahm6o7-{0}-o1o13a6vjx-o1o13a6vjx.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\qoe7kg7dwu-{0}-ttgo8qnofa-ttgo8qnofa.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\y7bfhqagnb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ihzzs2zsy4-{0}-muycvpuwrr-muycvpuwrr.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\ob0ed7tkop-{0}-87fc7y1x7t-87fc7y1x7t.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\effl0545e4-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\egy8xmhvhh-{0}-nssf4p2s3f-nssf4p2s3f.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\5ju7jcj6by-{0}-nssf4p2s3f-nssf4p2s3f.gz
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.json.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.development.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\staticwebassets.build.endpoints.json
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\Corporat.7D15A298.Up2Date
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\refint\CorporateSecurityPortal.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.pdb
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\CorporateSecurityPortal.genruntimeconfig.cache
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\ref\CorporateSecurityPortal.dll
-C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\obj\Debug\net10.0\compressed\tmeaes6xxq-{0}-lugek5hnai-lugek5hnai.gz
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.Development.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.runtime.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.endpoints.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.exe
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.deps.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.runtimeconfig.json
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.pdb
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.Bcl.Cryptography.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+D:/test/CorporateSecurityPortal/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.AssemblyReference.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/rpswa.dswa.cache.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.GeneratedMSBuildEditorConfig.editorconfig
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfoInputs.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfo.cs
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.CoreCompileInputs.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.MvcApplicationPartsAssemblyInfo.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cs
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/rjimswa.dswa.cache.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/bundle/CorporateSecurityPortal.styles.css
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/projectbundle/CorporateSecurityPortal.bundle.scp.css
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tmeaes6xxq-{0}-b9sayid5wm-b9sayid5wm.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/oyez5gu6a3-{0}-61n19gt1b8-61n19gt1b8.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jcy0su6151-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fz5wg9cdf8-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/kxvetciak2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u934xbx11n-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/mmyy5y6hor-{0}-aexeepp0ev-aexeepp0ev.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yaguq3eyz3-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dkl73hhgce-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8b327dlc2j-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/it53aeelz6-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/zekz8xd8n2-{0}-ub07r2b239-ub07r2b239.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/01bqj1exfy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9mfrjsf9wx-{0}-b7pk76d08c-b7pk76d08c.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rkwhcnap3i-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/cojqtcf50p-{0}-rzd6atqjts-rzd6atqjts.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dx8ne0gade-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/au5rlbzmc1-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7op6qiq8u5-{0}-jd9uben2k1-jd9uben2k1.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xig7mrkuyc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yozx2h5kqx-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jf19wd891o-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qqcl3ge1eo-{0}-c2oey78nd0-c2oey78nd0.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ync1ljk4ch-{0}-tdbxkamptv-tdbxkamptv.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78baew1uq6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h728z0dk8u-{0}-06098lyss8-06098lyss8.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/otjf04kkv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/41h09wvpgo-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/t9dvjka8ka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wu43jl9zpl-{0}-46ein0sx1k-46ein0sx1k.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/hckb9pal25-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/f428pb5j1g-{0}-37tfw0ft22-37tfw0ft22.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fg3yuwuax2-{0}-hrwsygsryq-hrwsygsryq.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ks5gvg27td-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/o40hecsvaa-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/x14vnvf98l-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/r5bkca7n3z-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/nit5rlu0c2-{0}-493y06b0oq-493y06b0oq.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8wsfpyzxwc-{0}-iovd86k7lj-iovd86k7lj.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qfr97kxrto-{0}-vr1egmr9el-vr1egmr9el.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rue0lvw61w-{0}-kbrnm935zg-kbrnm935zg.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xzdh4nbhcg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h9itjzmvm5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tj9c9cvqmv-{0}-notf2xhcfb-notf2xhcfb.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/k4wl9oulh4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wav2zblfk4-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ml6visdhqo-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/iukf1sk8im-{0}-47otxtyo56-47otxtyo56.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9g2d81eube-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u4kf44l45y-{0}-356vix0kms-356vix0kms.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/a26lu7emsj-{0}-83jwlth58m-83jwlth58m.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1xn9u29cwp-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/0yjp73j21m-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78qpac0o1b-{0}-ag7o75518u-ag7o75518u.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tzlpfr9ksx-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1ewlh8h7zp-{0}-0i3buxo5is-0i3buxo5is.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7t4nahm6o7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qoe7kg7dwu-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/y7bfhqagnb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ihzzs2zsy4-{0}-muycvpuwrr-muycvpuwrr.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ob0ed7tkop-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/effl0545e4-{0}-mlv21k5csn-mlv21k5csn.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/egy8xmhvhh-{0}-nssf4p2s3f-nssf4p2s3f.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/compressed/5ju7jcj6by-{0}-nssf4p2s3f-nssf4p2s3f.gz
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.development.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/swae.build.ex.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/Corporat.7D15A298.Up2Date
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.dll
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/refint/CorporateSecurityPortal.dll
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.pdb
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.genruntimeconfig.cache
+D:/test/CorporateSecurityPortal/obj/Debug/net10.0/ref/CorporateSecurityPortal.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.Development.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.endpoints.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.runtime.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.exe
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.deps.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.runtimeconfig.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.pdb
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.Bcl.Cryptography.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.AssemblyReference.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/rpswa.dswa.cache.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfoInputs.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfo.cs
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.CoreCompileInputs.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cs
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/rjimswa.dswa.cache.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/bundle/CorporateSecurityPortal.styles.css
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/projectbundle/CorporateSecurityPortal.bundle.scp.css
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/oyez5gu6a3-{0}-61n19gt1b8-61n19gt1b8.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jcy0su6151-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fz5wg9cdf8-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/kxvetciak2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u934xbx11n-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/mmyy5y6hor-{0}-aexeepp0ev-aexeepp0ev.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yaguq3eyz3-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dkl73hhgce-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8b327dlc2j-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/it53aeelz6-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/zekz8xd8n2-{0}-ub07r2b239-ub07r2b239.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/01bqj1exfy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9mfrjsf9wx-{0}-b7pk76d08c-b7pk76d08c.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rkwhcnap3i-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/cojqtcf50p-{0}-rzd6atqjts-rzd6atqjts.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dx8ne0gade-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/au5rlbzmc1-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7op6qiq8u5-{0}-jd9uben2k1-jd9uben2k1.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xig7mrkuyc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yozx2h5kqx-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jf19wd891o-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qqcl3ge1eo-{0}-c2oey78nd0-c2oey78nd0.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ync1ljk4ch-{0}-tdbxkamptv-tdbxkamptv.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78baew1uq6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h728z0dk8u-{0}-06098lyss8-06098lyss8.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/otjf04kkv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/41h09wvpgo-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/t9dvjka8ka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wu43jl9zpl-{0}-46ein0sx1k-46ein0sx1k.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/hckb9pal25-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/f428pb5j1g-{0}-37tfw0ft22-37tfw0ft22.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fg3yuwuax2-{0}-hrwsygsryq-hrwsygsryq.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ks5gvg27td-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/o40hecsvaa-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/x14vnvf98l-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/r5bkca7n3z-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/nit5rlu0c2-{0}-493y06b0oq-493y06b0oq.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8wsfpyzxwc-{0}-iovd86k7lj-iovd86k7lj.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qfr97kxrto-{0}-vr1egmr9el-vr1egmr9el.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rue0lvw61w-{0}-kbrnm935zg-kbrnm935zg.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xzdh4nbhcg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h9itjzmvm5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tj9c9cvqmv-{0}-notf2xhcfb-notf2xhcfb.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/k4wl9oulh4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wav2zblfk4-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ml6visdhqo-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/iukf1sk8im-{0}-47otxtyo56-47otxtyo56.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9g2d81eube-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u4kf44l45y-{0}-356vix0kms-356vix0kms.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/a26lu7emsj-{0}-83jwlth58m-83jwlth58m.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1xn9u29cwp-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/0yjp73j21m-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78qpac0o1b-{0}-ag7o75518u-ag7o75518u.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tzlpfr9ksx-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1ewlh8h7zp-{0}-0i3buxo5is-0i3buxo5is.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7t4nahm6o7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qoe7kg7dwu-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/y7bfhqagnb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ihzzs2zsy4-{0}-muycvpuwrr-muycvpuwrr.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ob0ed7tkop-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/effl0545e4-{0}-mlv21k5csn-mlv21k5csn.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/egy8xmhvhh-{0}-nssf4p2s3f-nssf4p2s3f.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/5ju7jcj6by-{0}-nssf4p2s3f-nssf4p2s3f.gz
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.development.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/swae.build.ex.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/Corporat.7D15A298.Up2Date
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/refint/CorporateSecurityPortal.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.pdb
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.genruntimeconfig.cache
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/ref/CorporateSecurityPortal.dll
+C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tmeaes6xxq-{0}-lugek5hnai-lugek5hnai.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.Development.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/appsettings.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.runtime.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.staticwebassets.endpoints.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.deps.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.runtimeconfig.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/CorporateSecurityPortal.pdb
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.OpenIdConnect.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.Bcl.Cryptography.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.AssemblyReference.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/rpswa.dswa.cache.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.GeneratedMSBuildEditorConfig.editorconfig
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfoInputs.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.AssemblyInfo.cs
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.csproj.CoreCompileInputs.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.MvcApplicationPartsAssemblyInfo.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.RazorAssemblyInfo.cs
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/bundle/CorporateSecurityPortal.styles.css
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/scopedcss/projectbundle/CorporateSecurityPortal.bundle.scp.css
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tmeaes6xxq-{0}-lugek5hnai-lugek5hnai.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/oyez5gu6a3-{0}-61n19gt1b8-61n19gt1b8.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jcy0su6151-{0}-fr7q2aak1r-fr7q2aak1r.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fz5wg9cdf8-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/kxvetciak2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u934xbx11n-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/mmyy5y6hor-{0}-aexeepp0ev-aexeepp0ev.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yaguq3eyz3-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dkl73hhgce-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8b327dlc2j-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/it53aeelz6-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/zekz8xd8n2-{0}-ub07r2b239-ub07r2b239.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/01bqj1exfy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9mfrjsf9wx-{0}-b7pk76d08c-b7pk76d08c.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rkwhcnap3i-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/cojqtcf50p-{0}-rzd6atqjts-rzd6atqjts.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/dx8ne0gade-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/au5rlbzmc1-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7op6qiq8u5-{0}-jd9uben2k1-jd9uben2k1.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xig7mrkuyc-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/yozx2h5kqx-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/jf19wd891o-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qqcl3ge1eo-{0}-c2oey78nd0-c2oey78nd0.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ync1ljk4ch-{0}-tdbxkamptv-tdbxkamptv.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78baew1uq6-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h728z0dk8u-{0}-06098lyss8-06098lyss8.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/otjf04kkv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/41h09wvpgo-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/t9dvjka8ka-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wu43jl9zpl-{0}-46ein0sx1k-46ein0sx1k.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/hckb9pal25-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/f428pb5j1g-{0}-37tfw0ft22-37tfw0ft22.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/fg3yuwuax2-{0}-hrwsygsryq-hrwsygsryq.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ks5gvg27td-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/o40hecsvaa-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/x14vnvf98l-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/r5bkca7n3z-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/nit5rlu0c2-{0}-493y06b0oq-493y06b0oq.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/8wsfpyzxwc-{0}-iovd86k7lj-iovd86k7lj.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qfr97kxrto-{0}-vr1egmr9el-vr1egmr9el.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/rue0lvw61w-{0}-kbrnm935zg-kbrnm935zg.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/xzdh4nbhcg-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/h9itjzmvm5-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tj9c9cvqmv-{0}-notf2xhcfb-notf2xhcfb.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/k4wl9oulh4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/wav2zblfk4-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ml6visdhqo-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/iukf1sk8im-{0}-47otxtyo56-47otxtyo56.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/9g2d81eube-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/u4kf44l45y-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/a26lu7emsj-{0}-ilo7uva0vt-ilo7uva0vt.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1xn9u29cwp-{0}-qlccset4i1-qlccset4i1.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/0yjp73j21m-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/78qpac0o1b-{0}-ag7o75518u-ag7o75518u.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/tzlpfr9ksx-{0}-xzw0cte36n-xzw0cte36n.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/1ewlh8h7zp-{0}-0i3buxo5is-0i3buxo5is.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/7t4nahm6o7-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/qoe7kg7dwu-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/y7bfhqagnb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ihzzs2zsy4-{0}-muycvpuwrr-muycvpuwrr.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/ob0ed7tkop-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/effl0545e4-{0}-jfsiqqwiad-jfsiqqwiad.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/egy8xmhvhh-{0}-hpcplmizcz-hpcplmizcz.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/compressed/5ju7jcj6by-{0}-hpcplmizcz-hpcplmizcz.gz
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.json.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.development.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/swae.build.ex.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/Corporat.7D15A298.Up2Date
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/refint/CorporateSecurityPortal.dll
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.pdb
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/CorporateSecurityPortal.genruntimeconfig.cache
+/home/runner/work/arde/arde/CorporateSecurityPortal/obj/Debug/net10.0/ref/CorporateSecurityPortal.dll

@@ -12,65 +12,65 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = CorporateSecurityPortal
 build_property.RootNamespace = CorporateSecurityPortal
-build_property.ProjectDir = C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal\
+build_property.ProjectDir = /home/runner/work/arde/arde/CorporateSecurityPortal/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\arjun\OneDrive\Desktop\main work\CorporateSecurityPortal
+build_property.MSBuildProjectDirectory = /home/runner/work/arde/arde/CorporateSecurityPortal
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/AccessDenied.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjZXNzRGVuaWVkLmNzaHRtbA==
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWNjZXNzRGVuaWVkLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Admin.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW4uY3NodG1s
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Admin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQWRtaW4uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Assets.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXNzZXRzLmNzaHRtbA==
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Assets.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQXNzZXRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Audit.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXVkaXQuY3NodG1s
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Audit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvQXVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Dashboard.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkLmNzaHRtbA==
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGFzaGJvYXJkLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Error.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Network.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTmV0d29yay5jc2h0bWw=
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Network.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvTmV0d29yay5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Shared/_ValidationScriptsPartial.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/_ViewImports.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/_ViewStart.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/arjun/OneDrive/Desktop/main work/CorporateSecurityPortal/Pages/Shared/_Layout.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = b-74t6ct2ryp
+[/home/runner/work/arde/arde/CorporateSecurityPortal/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-i2de8iz05c

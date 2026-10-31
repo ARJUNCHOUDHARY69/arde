@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorporateSecurityPortal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7fdc0ddcb858a0b7960b1ff3b38472671faf51c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorporateSecurityPortal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorporateSecurityPortal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
