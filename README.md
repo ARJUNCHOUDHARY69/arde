@@ -1,4 +1,4 @@
-# ArDeSecurity Enterprise IAM & Corporate Security Portal
+ IAM & Corporate Security Portal
 ### Complete Architecture, Keycloak Custom SPI, .NET 10 Portal & Environment Guide
 
 ---
@@ -88,6 +88,7 @@ The **Corporate Security Portal** is an enterprise web application built on **.N
 1. **OpenID Connect with PKCE**:
    - Modern Authorization Code Flow with Proof Key for Code Exchange (PKCE) enabled by default.
    - Enforces encrypted session cookies with secure same-site policies.
+   - https://drive.google.com/drive/folders/1co9_ZaVJJMDniNAZQy1MNQp5FRebk0Ac?usp=sharing
 2. **Keycloak Claims Transformer (`KeycloakClaimsTransformer.cs`)**:
    - Resolves multi-tiered claims into native .NET `ClaimTypes.Role` identities:
      - **Realm Roles**: Extracted from `realm_access.roles`
