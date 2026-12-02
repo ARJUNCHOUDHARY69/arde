@@ -1,0 +1,293 @@
+{
+  "id": "ARDE",
+  "realm": "ARDE",
+  "displayName": "ArDeSecurity Platform",
+  "displayNameHtml": "<div class=\"kc-logo-text\"><span>ArDeSecurity Platform</span></div>",
+  "enabled": true,
+  "sslRequired": "external",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "bruteForceProtected": true,
+  "roles": {
+    "realm": [
+      {
+        "name": "Security Administrator",
+        "description": "Full administration of security configuration and access control (ROLEID=1)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "corporate-security-portal": ["Security Administrator"],
+            "security-agent-console": ["Security Administrator"]
+          }
+        }
+      },
+      {
+        "name": "Security Auditor",
+        "description": "Performs information security audits and records findings (ROLEID=2)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "corporate-security-portal": ["Security Auditor"],
+            "audit-manager": ["Security Auditor"]
+          }
+        }
+      },
+      {
+        "name": "Asset Manager",
+        "description": "Maintains information security assets and ownership records (ROLEID=3)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "asset-management": ["Asset Manager"]
+          }
+        }
+      },
+      {
+        "name": "Network Administrator",
+        "description": "Manages network devices and connectivity (ROLEID=4)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "network-monitor": ["Network Administrator"]
+          }
+        }
+      },
+      {
+        "name": "Security Analyst",
+        "description": "Monitors security events, agents and audit activity (ROLEID=5)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "corporate-security-portal": ["Security Analyst"],
+            "network-monitor": ["Security Analyst"],
+            "security-agent-console": ["Security Analyst"],
+            "audit-manager": ["Security Analyst"]
+          }
+        }
+      },
+      {
+        "name": "Application User",
+        "description": "Standard authenticated application user (ROLEID=6)",
+        "composite": true,
+        "composites": {
+          "client": {
+            "corporate-security-portal": ["Application User"],
+            "asset-management": ["Application User"]
+          }
+        }
+      }
+    ],
+    "client": {
+      "corporate-security-portal": [
+        { "name": "Security Administrator" },
+        { "name": "Security Auditor" },
+        { "name": "Security Analyst" },
+        { "name": "Application User" }
+      ],
+      "asset-management": [
+        { "name": "Asset Manager" },
+        { "name": "Application User" }
+      ],
+      "audit-manager": [
+        { "name": "Security Auditor" },
+        { "name": "Security Analyst" }
+      ],
+      "network-monitor": [
+        { "name": "Network Administrator" },
+        { "name": "Security Analyst" }
+      ],
+      "security-agent-console": [
+        { "name": "Security Administrator" },
+        { "name": "Security Analyst" }
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "Security",
+      "path": "/Security",
+      "attributes": {
+        "group_code": ["101"]
+      }
+    },
+    {
+      "name": "Networking",
+      "path": "/Networking",
+      "attributes": {
+        "group_code": ["102"]
+      }
+    },
+    {
+      "name": "Applications",
+      "path": "/Applications",
+      "attributes": {
+        "group_code": ["103"]
+      }
+    },
+    {
+      "name": "Audit",
+      "path": "/Audit",
+      "attributes": {
+        "group_code": ["104"]
+      }
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "corporate-security-portal",
+      "name": "Corporate Security Portal",
+      "description": "Central information security management portal (APPID=1)",
+      "rootUrl": "https://security.example.org",
+      "baseUrl": "/",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "secret": "arde-secret-2026",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "ArDe 3-Tier RBAC Role Mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "arde-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "claim.name": "arde_roles",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "asset-management",
+      "name": "Asset Management",
+      "description": "IT asset registration and ownership management (APPID=2)",
+      "rootUrl": "https://security.example.org/assets",
+      "baseUrl": "/",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "secret": "arde-secret-2026",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "ArDe 3-Tier RBAC Role Mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "arde-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "claim.name": "arde_roles",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "audit-manager",
+      "name": "Audit Manager",
+      "description": "Information security audit planning and compliance tracking (APPID=3)",
+      "rootUrl": "https://security.example.org/audit",
+      "baseUrl": "/",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "secret": "arde-secret-2026",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "ArDe 3-Tier RBAC Role Mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "arde-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "claim.name": "arde_roles",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "network-monitor",
+      "name": "Network Monitor",
+      "description": "Network device and connectivity monitoring (APPID=4)",
+      "rootUrl": "https://security.example.org/network",
+      "baseUrl": "/",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "secret": "arde-secret-2026",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "ArDe 3-Tier RBAC Role Mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "arde-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "claim.name": "arde_roles",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "security-agent-console",
+      "name": "Security Agent Console",
+      "description": "Endpoint security agent administration console (APPID=5)",
+      "rootUrl": "https://security.example.org/agents",
+      "baseUrl": "/",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "secret": "arde-secret-2026",
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true,
+      "protocolMappers": [
+        {
+          "name": "ArDe 3-Tier RBAC Role Mapper",
+          "protocol": "openid-connect",
+          "protocolMapper": "arde-role-mapper",
+          "consentRequired": false,
+          "config": {
+            "claim.name": "arde_roles",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "components": {
+    "org.keycloak.storage.UserStorageProvider": [
+      {
+        "name": "arde-mysql-storage",
+        "providerId": "arde-user-storage",
+        "subComponents": {},
+        "config": {
+          "priority": ["0"],
+          "enabled": ["true"],
+          "cachePolicy": ["NO_CACHE"],
+          "jdbcUrl": ["jdbc:mysql://localhost:3306/ardesecurity?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"],
+          "dbUser": ["keycloak_ro"],
+          "dbPassword": ["Kc@ArDe2026!"]
+        }
+      }
+    ]
+  }
+}
