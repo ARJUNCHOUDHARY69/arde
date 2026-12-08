@@ -20,6 +20,10 @@ Instead of moving user accounts into a new database or rewriting your legacy dat
   * **SHA-1 Hashing & Constant-Time Comparison:** Passwords are stored in MySQL as 40-character **SHA-1** cryptographic hashes rather than readable text. During login, the Custom SPI verifies hashes using **constant-time byte comparison**, meaning every check takes the exact same amount of time so attackers cannot guess passwords by measuring response speed (timing attacks).
   * **Encrypted Cookies & Role-Guarded Routes:** Once logged in, the user's session is stored in an encrypted HTTP cookie on the .NET Portal. Every protected page enforces strict server-side authorization policies, automatically blocking disabled users or anyone without the required role.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f751b6b8-2363-424b-9fe2-b8063f989558" /> <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a2902070-ada6-48e4-bd40-c5fc94d0ffb6" />
+
+
+
 ---
 
 ## 2. Key Benefits
