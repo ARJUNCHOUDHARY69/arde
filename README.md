@@ -109,6 +109,8 @@ Before editing `.env`, run these commands in your terminal to find the exact pat
 whereis java
 whereis mysql
 ```
+<img width="848" height="87" alt="image" src="https://github.com/user-attachments/assets/e4464f38-9966-4e2a-ac8c-53dbd578e88d" />
+
 
 Copy `.env.example` to `.env` and update the paths and passwords to match your Linux system:
 
