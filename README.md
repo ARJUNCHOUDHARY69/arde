@@ -1,5 +1,8 @@
 # Complete Architecture: Keycloak, Custom SPI, .NET Portal & Environment Guide
 
+<img width="3200" height="1720" alt="architecture-diagram" src="https://github.com/user-attachments/assets/67d9cb8d-a2f9-4152-aa67-1ff5a93bf5ed" />
+
+
 ---
 
 ## 1. How It Works (Simple Overview)
