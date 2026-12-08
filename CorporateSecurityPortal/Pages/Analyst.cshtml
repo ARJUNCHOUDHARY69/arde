@@ -1,0 +1,51 @@
+@page
+@model AnalystModel
+@{
+    ViewData["Title"] = "Security Analyst Portal";
+}
+
+<div class="alert alert-info">
+    <h2><i class="bi bi-shield-shaded"></i> Security Analyst Portal</h2>
+    <p>This workspace is restricted to users with the <strong>Security Analyst</strong> role.</p>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6 mb-3">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-header bg-dark text-white fw-bold">
+                <i class="bi bi-graph-up me-1"></i> Threat & Incident Telemetry
+            </div>
+            <div class="card-body">
+                <p>Welcome, <strong>@User.Identity?.Name</strong>. Security telemetry stream is active.</p>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Active Threat Level
+                        <span class="badge bg-success">Normal (Level 1)</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Anomalous Login Attempts
+                        <span class="badge bg-secondary">0 detected</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        Endpoint Agent Heartbeats
+                        <span class="badge bg-primary">100% Healthy</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-header bg-secondary text-white fw-bold">
+                <i class="bi bi-list-check me-1"></i> Analysis Queue
+            </div>
+            <div class="card-body">
+                <p class="text-muted">No pending incident triage tickets assigned.</p>
+                <div class="alert alert-light border">
+                    <small><i class="bi bi-info-circle me-1"></i> Connected to: <strong>Corporate Security Portal</strong> (Keycloak Realm: <code>ARDE</code>)</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

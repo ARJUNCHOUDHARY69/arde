@@ -1,0 +1,177 @@
+@page
+@model DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="d-flex align-items-center justify-content-between mt-3 mb-4">
+    <h1 class="mb-0">User Dashboard</h1>
+    <span class="badge bg-success px-3 py-2 fs-6">
+        <i class="bi bi-shield-check me-1"></i>Keycloak SSO Authenticated
+    </span>
+</div>
+
+<!-- Row 1: Employee Identity & Organizational Role -->
+<div class="row">
+    <!-- User Information -->
+    <div class="col-md-6">
+        <div class="card mb-4 shadow-sm border-0">
+            <div class="card-header bg-primary text-white fw-bold">
+                <i class="bi bi-person-fill me-1"></i>User Information
+            </div>
+            <div class="card-body">
+                <p class="mb-2"><strong>Name:</strong> @Model.Name</p>
+                <p class="mb-2"><strong>Employee ID:</strong> @Model.Username</p>
+                <p class="mb-0"><strong>Email:</strong> @Model.Email</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layer 2: Organizational (Realm) Role -->
+    <div class="col-md-6">
+        <div class="card mb-4 shadow-sm border-0">
+            <div class="card-header text-white fw-bold" style="background-color: #6f42c1;">
+                <i class="bi bi-award-fill me-1"></i>Organizational (Realm) Role [Layer 2]
+            </div>
+            <div class="card-body">
+                <p class="text-muted small mb-2">Global company-wide security permissions:</p>
+                @if (Model.OrgRoles.Any())
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var role in Model.OrgRoles)
+                        {
+                            <li class="list-group-item d-flex align-items-center justify-content-between px-0">
+                                <span class="fw-bold text-dark fs-5">@role</span>
+                                <span class="badge" style="background-color: #6f42c1;">Realm Role</span>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">No organizational roles assigned.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Row 2: Application Roles & Department Groups -->
+<div class="row">
+    <!-- Layer 1: Application (Client) Roles -->
+    <div class="col-md-6">
+        <div class="card mb-4 shadow-sm border-0">
+            <div class="card-header bg-success text-white fw-bold">
+                <i class="bi bi-laptop-fill me-1"></i>Application (Client) Roles [Layer 1]
+            </div>
+            <div class="card-body">
+                <p class="text-muted small mb-2">Permissions granted across enterprise client applications:</p>
+                @if (Model.AppRoles.Any())
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var role in Model.AppRoles)
+                        {
+                            <li class="list-group-item d-flex align-items-center justify-content-between px-0">
+                                <span>@role</span>
+                                <span class="badge bg-success">App Role</span>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">No direct application roles assigned.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- Layer 3: Department & Group Roles -->
+    <div class="col-md-6">
+        <div class="card mb-4 shadow-sm border-0">
+            <div class="card-header bg-info text-dark fw-bold">
+                <i class="bi bi-people-fill me-1"></i>Department & Group Roles [Layer 3]
+            </div>
+            <div class="card-body">
+                <p class="text-muted small mb-2">Department team boundary and group role scope:</p>
+                <div class="mb-3">
+                    <strong>Department:</strong>
+                    @if (Model.Groups.Any())
+                    {
+                        @foreach (var group in Model.Groups)
+                        {
+                            <span class="badge bg-dark ms-1">@group</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-muted ms-1">None assigned</span>
+                    }
+                </div>
+
+                @if (Model.GroupRoles.Any())
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var role in Model.GroupRoles)
+                        {
+                            <li class="list-group-item d-flex align-items-center justify-content-between px-0">
+                                <span>@role</span>
+                                <span class="badge bg-info text-dark">Group Role</span>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">No group roles assigned.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Keycloak System Roles (Clean, separated so they don't pollute business roles) -->
+@if (Model.SystemRoles.Any())
+{
+    <div class="card mb-4 shadow-sm border-0">
+        <div class="card-header bg-light text-secondary py-2">
+            <small class="fw-bold">Keycloak System / Infrastructure Roles</small>
+        </div>
+        <div class="card-body py-2">
+            <div class="d-flex flex-wrap gap-1">
+                @foreach (var role in Model.SystemRoles)
+                {
+                    <span class="badge bg-secondary">@role</span>
+                }
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Raw Claims (JWT Data) -->
+<div class="card shadow-sm border-0 mb-4">
+    <div class="card-header bg-secondary text-white fw-bold">
+        <i class="bi bi-code-slash me-1"></i>Raw Claims (JWT Token Payload)
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+            <table class="table table-sm table-striped table-hover mb-0">
+                <thead class="table-light sticky-top">
+                    <tr>
+                        <th style="width: 35%;">Claim Type</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var claim in Model.AllClaims)
+                    {
+                        <tr>
+                            <td><small class="text-primary font-monospace">@claim.Type</small></td>
+                            <td><small class="text-break font-monospace">@claim.Value</small></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
