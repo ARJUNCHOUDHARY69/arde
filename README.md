@@ -191,11 +191,17 @@ bin/kc.sh start-dev
 * **Keycloak URL:** `http://localhost:8080`
 * **Realm:** `ARDE`
 
+<img width="1207" height="390" alt="image" src="https://github.com/user-attachments/assets/ddc63f6d-87f7-4eee-ae99-531db264af1a" />
+
+
 ### Step 7: Run the .NET Portal
 In a new terminal, navigate to the portal directory and run the application:
 ```bash
 cd CorporateSecurityPortal
 dotnet run
 ```
+<img width="1017" height="412" alt="image" src="https://github.com/user-attachments/assets/9bb405b8-b86d-445d-b244-00dfb2763e82" />
+
+
 * **Portal URL:** `https://localhost:7001` (or `http://localhost:5001`)
 * Open the URL in your browser and click **Log In** to authenticate through Keycloak.
