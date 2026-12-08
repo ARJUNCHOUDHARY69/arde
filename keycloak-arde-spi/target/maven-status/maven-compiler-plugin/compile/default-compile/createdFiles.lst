@@ -1,0 +1,13 @@
+org\arde\keycloak\ArdeUserAdapter.class
+org\arde\keycloak\model\ArdeAppRole.class
+org\arde\keycloak\model\ArdeOrgRole.class
+org\arde\keycloak\ArdeUserStorageProvider.class
+org\arde\keycloak\ArdeDbAdapter.class
+org\arde\keycloak\ArdeRoleMapperProvider.class
+org\arde\keycloak\model\ArdeUser.class
+org\arde\keycloak\ArdeEventListenerProvider.class
+org\arde\keycloak\ArdeUserStorageProviderFactory.class
+org\arde\keycloak\ArdePasswordEncoder.class
+org\arde\keycloak\ArdeEnvLoader.class
+org\arde\keycloak\ArdeEventListenerProviderFactory.class
+org\arde\keycloak\model\ArdeGroupRole.class
