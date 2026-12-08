@@ -136,6 +136,8 @@ sudo apt upgrade -y
 ```bash
 sudo apt install -y default-jdk
 ```
+<img width="1142" height="407" alt="image" src="https://github.com/user-attachments/assets/d3cbe831-af0d-4924-8cbe-91db1beb024b" />
+
 
 ### Step 2: Install MySQL Server
 ```bash
