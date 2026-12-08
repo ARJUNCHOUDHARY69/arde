@@ -127,6 +127,8 @@ cp .env.example .env
 sudo apt update
 sudo apt upgrade -y
 ```
+<img width="887" height="453" alt="image" src="https://github.com/user-attachments/assets/bc391f17-e934-4e46-8ee6-70acb2425b1a" />
+
 
 ### Step 1: Install Java (JDK)
 ```bash
