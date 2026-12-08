@@ -143,6 +143,8 @@ sudo apt install -y default-jdk
 ```bash
 sudo apt install -y mysql-server
 ```
+<img width="900" height="420" alt="image" src="https://github.com/user-attachments/assets/4b015f7e-db0f-48be-8308-b6a6c9429f7e" />
+
 
 ### Step 3: Set MySQL Root Password & Install MySQL Workbench
 Open the MySQL shell and set the root password:
