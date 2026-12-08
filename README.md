@@ -128,6 +128,8 @@ sudo apt update
 sudo apt upgrade -y
 ```
 <img width="887" height="453" alt="image" src="https://github.com/user-attachments/assets/bc391f17-e934-4e46-8ee6-70acb2425b1a" />
+<img width="1186" height="576" alt="image" src="https://github.com/user-attachments/assets/dfd9771c-cb6a-4968-bd95-c8f5e71c377e" />
+
 
 
 ### Step 1: Install Java (JDK)
