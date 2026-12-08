@@ -155,17 +155,23 @@ Run these SQL commands inside the MySQL prompt:
 ```sql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH caching_sha2_password BY '1234';
 ```
+<img width="1002" height="332" alt="image" src="https://github.com/user-attachments/assets/9c63f73b-3765-4e82-bb4b-af8f5f73508e" />
+
 
 Install **MySQL Workbench Community** (install `snapd` first if it is not already installed):
 ```bash
 sudo apt install -y snapd
 sudo snap install mysql-workbench-community
 ```
+<img width="1202" height="206" alt="image" src="https://github.com/user-attachments/assets/67df352a-2ddc-40f6-b635-995f0b88ed19" />
+
 
 ### Step 4: Install .NET 10 SDK
 ```bash
 sudo apt install -y dotnet-sdk-10.0
 ```
+<img width="987" height="363" alt="image" src="https://github.com/user-attachments/assets/cfcb2cf0-8b0b-4ec0-ac42-c2d787286ecb" />
+
 
 ### Step 5: Run the Required SQL Script
 Import the SQL setup script into MySQL:
